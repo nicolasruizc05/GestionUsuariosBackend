@@ -19,8 +19,8 @@ class UsuarioController:
     @staticmethod
     def enviarCredencialesAlCorreo(destinatario, username, password):
         try:
-            userCorreo = os.getenv('USERNAME_CORREO')
-            passwordCorreo = os.getenv('PASSWORD_CORREO')
+            userCorreo = os.getenv('USER_EMAIL')
+            passwordCorreo = os.getenv('PASSWORD_EMAIL')
             
             if not userCorreo or not passwordCorreo:
                 print("Advertencia: Credenciales de correo no configuradas en .env")
